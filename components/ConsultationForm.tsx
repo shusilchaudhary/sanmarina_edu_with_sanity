@@ -178,7 +178,7 @@ const ConsultationForm: React.FC<ConsultationFormProps> = ({ title = "Book a Fre
               value={formData.phone}
               onChange={handleChange}
               className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition-all"
-              placeholder="+977 9800000000"
+              placeholder="+977 9802372602"
             />
           </div>
         </div>

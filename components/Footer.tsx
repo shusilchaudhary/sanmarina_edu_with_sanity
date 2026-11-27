@@ -88,7 +88,11 @@ const Footer: React.FC = () => {
                     <Mail size={18} className="text-[#0056b3]" />
                  </div>
                  <span>info@sanmarina.edu.np</span>
+                 
                </a>
+               <div className="whatsappqr w-36 h-36 rounded overflow-hidden ">
+                    <img src="/assets/whatsappqr.png" alt="" className='w-full h-full object-cover object-center' />
+               </div>
             </div>
           </div>
         </div>
