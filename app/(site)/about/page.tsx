@@ -144,7 +144,7 @@ const FALLBACK_SETTINGS: Record<string, string> = {
   stat_students: "1,500+",
   stat_universities: "100+",
   stat_branches: "4",
-  stat_experience: "2+",
+  stat_experience: "4+",
   phone_head_office: "015-922004",
   phone_baneshwor: "015927731",
   phone_dang: "082591130",
@@ -251,7 +251,7 @@ export default async function AboutPage() {
       label: "Partner Universities Worldwide",
     },
     { number: settings.stat_branches || "4", label: "Branches Across Nepal" },
-    { number: settings.stat_experience || "2+", label: "Years of Experience" },
+    { number: settings.stat_experience || "4+", label: "Years of Experience" },
   ];
 
   const branches = [

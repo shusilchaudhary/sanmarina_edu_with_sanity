@@ -116,7 +116,7 @@ const Navbar: React.FC = () => {
           </a>
           <span className="text-white/20 text-lg">|</span>
           <a
-            href="https://wa.me/9779700003731"
+            href="https://wa.me/9779802372602"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-1.5 active:opacity-70 transition-opacity"
