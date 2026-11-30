@@ -42,100 +42,94 @@ type TeamMember = {
   name: string;
   role: string;
   image_url: string;
-  branch: string;
-  sort_order: number;
+
   active: boolean;
 };
 type SiteSetting = { key: string; value: string };
 
 const FALLBACK_MEMBERS: TeamMember[] = [
   {
+    name: "Tika Mani Dhungel",
+    role: "Managing Director & Founder",
+    image_url: "/assets/tika_mani_dhungel.jpeg",
+    active: true,
+  },
+  {
+    name: "Salikram Pandeya",
+    role: "Co founder",
+    image_url: "/assets/shalik_02.png",
+    
+    active: true,
+  },
+  {
     name: "Sandip Baraili",
     role: "Chief Operating Officer",
-    image_url: "/assets/Sandip_baraili.jpeg",
-    branch: "head-office",
-    sort_order: 1,
+    image_url: "/assets/Sandip_baraili.png",
+    
     active: true,
   },
   {
     name: "Sanjay Shrestha",
     role: "Manager",
     image_url: "/assets/sanjay_001.png",
-    branch: "head-office",
-    sort_order: 2,
     active: true,
   },
   {
     name: "Nita Ghimire",
-    role: "Admin",
+    role: "Admin/Accountant",
     image_url: "/assets/nita_miss_01.png",
-    branch: "head-office",
-    sort_order: 3,
+
     active: true,
   },
   {
     name: "Sujana Shrestha",
-    role: "Counsellor",
+    role: "Senior Counselor",
     image_url: "/assets/sujana_miss_03.jpeg",
-    branch: "baneshwor",
-    sort_order: 4,
+   
     active: true,
   },
    {
     name: "Yubraj Khanal",
-    role: "Counsellor",
+    role: "UK Counsellor",
     image_url: "/assets/yubraj_khanal_01.jpeg",
-    branch: "head-office",
-    sort_order: 1,
+    
     active: true,
   },
   {
     name: "Shreejana Basnet",
-    role: "Admission Officer",
+    role: "Document Officer",
     image_url: "/assets/srijana_miss.jpeg",
-    branch: "head-office",
-    sort_order: 5,
+    
     active: true,
   },
   {
-    name: "Sujata Gautam",
+    name: "Shreya Sah",
     role: "Front Desk Officer",
-    image_url: "/assets/sujata_gautam_01.jpeg",
-    branch: "head-office",
-    sort_order: 6,
+    image_url: "/assets/shreyasah.jpeg",
+   
     active: true,
   },
  
   {
     name: "Sangita Jaishi",
-    role: "Front Desk Officer and Content Creator ",
+    role: "Front Desk Officer ",
     image_url: "/assets/SangitaMiss.PNG",
-    branch: "baneshwor",
-    sort_order: 2,
+   
     active: true,
   },
-  {
-    name: "Shusil Chaudhary",
-    role: "Digital Marketing Officer",
-    image_url: "/assets/shusil.png",
-    branch: "baneshwor",
-    sort_order: 3,
-    active: true,
-  },
-  {
-    name: "Shalik",
-    role: "Managing Director",
-    image_url: "/assets/shalik_02.png",
-    branch: "dang",
-    sort_order: 1,
-    active: true,
-  },
+  
   {
     name: "Laxmi Budhathoki",
     role: "Japanese Language Teacher & Counsellor",
     image_url: "/assets/laxmi_budhathoki.png",
-    branch: "dang",
-    sort_order: 2,
+  
+    active: true,
+  },
+   {
+    name: "Jitendra Biswas",
+    role: "Digital Marketing Officer",
+    image_url: "/assets/jitendra_biswas.png",
+   
     active: true,
   },
 ];
@@ -564,35 +558,29 @@ export default async function AboutPage() {
       </section>
 
       {/* Meet Our Team */}
-      <section className="py-24 bg-slate-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold text-[#001F3F] mb-4">
-              Meet Our Team
-            </h2>
-            <p className="text-gray-600 text-lg max-w-2xl mx-auto">
-              Experienced counsellors, language instructors, and support staff
-              dedicated to your success.
-            </p>
-          </div>
-          {branchOrder.map((branchKey) => {
-            const branchMembers = byBranch[branchKey];
-            if (!branchMembers?.length) return null;
-            return (
-              <div key={branchKey} className="mb-16">
-                <h3 className="text-2xl font-bold text-[#001F3F] mb-8 text-center border-b pb-4">
-                  {BRANCH_LABELS[branchKey]}
-                </h3>
-                <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
-                  {branchMembers.map((member, index) => (
-                    <MemberCard key={member.id ?? index} member={member} />
-                  ))}
-                </div>
-              </div>
-            );
-          })}
-        </div>
-      </section>
+     
+<section className="py-24 bg-slate-50">
+  <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div className="text-center mb-16">
+      <h2 className="text-3xl md:text-4xl font-bold text-[#001F3F] mb-4">
+        Meet Our Team
+      </h2>
+      <p className="text-gray-600 text-lg max-w-2xl mx-auto">
+        Experienced counsellors, language instructors, and support staff
+        dedicated to your success.
+      </p>
+    </div>
+
+    <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-6 gap-y-12">
+      {members.map((member, index) => (
+        <MemberCard
+          key={member.id ?? index}
+          member={member}
+        />
+      ))}
+    </div>
+  </div>
+</section>
 
       {/* Our Values */}
       <section className="py-24 bg-white">
