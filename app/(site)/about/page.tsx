@@ -64,7 +64,7 @@ const FALLBACK_MEMBERS: TeamMember[] = [
   {
     name: "Sandip Baraili",
     role: "Chief Operating Officer",
-    image_url: "/assets/Sandip_baraili.png",
+    image_url: "/assets/sandip_baraili.png",
     
     active: true,
   },
