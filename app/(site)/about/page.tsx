@@ -49,7 +49,7 @@ type SiteSetting = { key: string; value: string };
 
 const FALLBACK_MEMBERS: TeamMember[] = [
   {
-    name: "Tika Mani Dhungel",
+    name: "Tika Mani Dhungel(Lawer)",
     role: "Managing Director & Founder",
     image_url: "/assets/tika_mani_dhungel.jpeg",
     active: true,
