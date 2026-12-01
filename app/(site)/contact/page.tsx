@@ -9,13 +9,13 @@ const ContactFormNative = dynamic(() => import('@/components/ContactFormNative')
 });
 export const metadata: Metadata = {
   title: 'Contact San Marina Nepal | Kathmandu, Dang',
-  description: 'Contact San Marina: 4 branches in Kathmandu (Tinkune, Baneshwor), Dang, Itahari. Call 015-922004. Free study abroad consultation. Sun-Fri 9AM-6PM.',
-  keywords: 'contact san marina, san marina kathmandu, education consultancy contact nepal, study abroad consultancy kathmandu, san marina itahari, san marina dang',
+  description: 'Contact San Marina: 4 branches in Kathmandu (Tinkune, Baneshwor), Dang. Call 015-922004. Free study abroad consultation. Sun-Fri 9AM-6PM.',
+  keywords: 'contact san marina, san marina kathmandu, education consultancy contact nepal, study abroad consultancy kathmandu, san marina dang',
   alternates: {
     canonical: 'https://www.sanmarina.edu.np/contact/',
   },
   openGraph: {
-    title: 'Contact San Marina | Kathmandu, Dang, Itahari',
+    title: 'Contact San Marina | Kathmandu, Dang',
     description: '4 branches. Call 015-922004. Free study abroad consultation.',
     url: 'https://www.sanmarina.edu.np/contact/',
   },
@@ -62,13 +62,7 @@ const contactSchema = {
           addressRegion: 'Dang',
           addressCountry: 'NP',
         },
-        {
-          '@type': 'PostalAddress',
-          name: 'Itahari Branch',
-          addressLocality: 'Itahari',
-          addressRegion: 'Sunsari',
-          addressCountry: 'NP',
-        },
+       
       ],
       openingHoursSpecification: {
         '@type': 'OpeningHoursSpecification',
@@ -85,7 +79,7 @@ const contactSchema = {
           name: 'How do I contact San Marina Education Consultancy?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Call 015-922004 (Head Office), visit branches in Tinkune, Baneshwor (Kathmandu), Ghorahi (Dang), or Itahari. Email info@sanmarina.edu.np. Free consultation Sun-Fri 9AM-6PM.',
+            text: 'Call 015-922004 (Head Office), visit branches in Tinkune, Baneshwor (Kathmandu), Ghorahi (Dang). Email info@sanmarina.edu.np. Free consultation Sun-Fri 9AM-6PM.',
           },
         },
         {
@@ -93,7 +87,7 @@ const contactSchema = {
           name: 'Where are San Marina branches in Nepal?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: '4 branches: Head Office Tinkune, Kathmandu; Baneshwor, Kathmandu; Ghorahi, Dang; Itahari, Sunsari. All offer free study abroad consultation.',
+            text: '4 branches: Head Office Tinkune, Kathmandu; Baneshwor, Kathmandu; Ghorahi, Dang. All offer free study abroad consultation.',
           },
         },
         {
@@ -132,13 +126,7 @@ export default function ContactPage() {
       hours: 'Sun-Fri: 9:00 AM - 6:00 PM',
       mapsLink: 'https://www.google.com/maps/search/San+Marina+Education+Consultancy+Ghorahi+Dang+Nepal',
     },
-    {
-      name: 'Itahari Branch',
-      address: 'Itahari, Sunsari',
-      phone: '980003731',
-      hours: 'Sun-Fri: 9:00 AM - 6:00 PM',
-      mapsLink: 'https://www.google.com/maps/search/San+Marina+Education+Consultancy+Itahari+Sunsari+Nepal',
-    },
+   
   ];
 
   return (
@@ -162,7 +150,7 @@ export default function ContactPage() {
               Contact San Marina
             </h1>
             <p className="text-xl text-gray-600 leading-relaxed">
-              Have questions about studying abroad? Reach out through any of our 4 branches in Kathmandu, Dang & Itahari—or fill the form below for a free consultation.
+              Have questions about studying abroad? Reach out through any of our 4 branches in Kathmandu, Dang , fill the form below for a free consultation.
             </p>
             <p className="mt-4 text-sm text-gray-500">
               <Link href="/consultation/" className="text-blue-600 font-semibold hover:underline">Book free consultation</Link>
@@ -176,7 +164,7 @@ export default function ContactPage() {
       {/* Contact Info Cards */}
       <section className="py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
+          <div className="grid md:grid-cols-2 lg:flex lg:justify-center gap-8 mb-16">
             {branches.map((branch, index) => (
               <div key={index} className="bg-white p-8 rounded-2xl shadow-lg">
                 <h3 className="text-xl font-bold text-[#001F3F] mb-4">{branch.name}</h3>
@@ -214,11 +202,11 @@ export default function ContactPage() {
             <div className="space-y-6">
               <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
                 <h3 className="text-lg font-bold text-[#001F3F] mb-2">How do I contact San Marina Education Consultancy?</h3>
-                <p className="text-gray-600">Call 015-922004 (Head Office) or 015927731 (Baneshwor), visit us in Tinkune, Baneshwor, Ghorahi (Dang), or Itahari. Email info@sanmarina.edu.np. Free consultation Sun-Fri 9AM-6PM.</p>
+                <p className="text-gray-600">Call 015-922004 (Head Office) or 015927731 (Baneshwor), visit us in Tinkune, Baneshwor, Ghorahi (Dang). Email info@sanmarina.edu.np. Free consultation Sun-Fri 9AM-6PM.</p>
               </div>
               <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
                 <h3 className="text-lg font-bold text-[#001F3F] mb-2">Where are San Marina branches in Nepal?</h3>
-                <p className="text-gray-600">4 branches: Head Office (Tinkune, Kathmandu), Baneshwor (Kathmandu), Ghorahi (Dang), Itahari (Sunsari). <Link href="/about/" className="text-blue-600 font-semibold hover:underline">Learn more about us</Link>.</p>
+                <p className="text-gray-600">4 branches: Head Office (Tinkune, Kathmandu), Baneshwor (Kathmandu), Ghorahi (Dang). <Link href="/about/" className="text-blue-600 font-semibold hover:underline">Learn more about us</Link>.</p>
               </div>
               <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
                 <h3 className="text-lg font-bold text-[#001F3F] mb-2">What are San Marina office hours?</h3>

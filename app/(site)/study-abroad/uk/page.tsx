@@ -616,7 +616,7 @@ export default function UKStudyPage() {
               Apply Now
             </Link>
             <a
-              href="https://wa.me/977015927731"
+              href="https://wa.me/9779802372602"
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-2 bg-[#25D366] text-white px-6 py-3 rounded-xl font-bold hover:bg-[#128C7E] transition-all shadow-lg"
@@ -1732,7 +1732,7 @@ export default function UKStudyPage() {
               Apply Now
             </Link>
             <a
-              href="https://wa.me/977015927731"
+              href="https://wa.me/9779802372602"
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center justify-center gap-2 bg-[#25D366] text-white px-8 py-4 rounded-xl font-bold hover:bg-[#128C7E] transition-all"
