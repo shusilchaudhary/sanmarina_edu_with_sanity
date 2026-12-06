@@ -49,6 +49,7 @@ const belgiumData = {
   slug: 'belgium',
   heroImage: '/assets/belgium.webp',
   description: 'Belgium hosts 44,000+ international students. Tuition €835–€8,000/year; living €700–€1,250/month. ARES scholarship for Nepali students. Work 650 hrs/year (2025). 12-month post-study search year. Brussels, Leuven, Ghent. Study in Belgium in English at KU Leuven, Ghent, Brussels.',
+  lastUpdated:"dec",
   stats: {
     universities: '50+',
     internationalStudents: '44,000+',
@@ -272,7 +273,7 @@ export default function BelgiumStudyPage() {
             <Link href="/contact/" className="inline-flex items-center gap-2 bg-white/20 text-white border-2 border-white px-6 py-3 rounded-xl font-bold hover:bg-white/30 transition-all shadow-lg">
               Apply Now
             </Link>
-            <a href="https://wa.me/977015927731" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 bg-[#25D366] text-white px-6 py-3 rounded-xl font-bold hover:bg-[#128C7E] transition-all shadow-lg">
+            <a href="https://wa.me/9779802372602" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 bg-[#25D366] text-white px-6 py-3 rounded-xl font-bold hover:bg-[#128C7E] transition-all shadow-lg">
               <Phone size={18} /><span>WhatsApp Us</span>
             </a>
           </div>
@@ -713,7 +714,7 @@ export default function BelgiumStudyPage() {
             >
               Explore Europe Programs
             </Link>
-            <a href="https://wa.me/977015927731" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 bg-[#25D366] text-white px-8 py-4 rounded-xl font-bold hover:bg-[#128C7E] transition-all">
+            <a href="https://wa.me/9779802372602" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 bg-[#25D366] text-white px-8 py-4 rounded-xl font-bold hover:bg-[#128C7E] transition-all">
               <Phone size={20} /> WhatsApp
             </a>
           </div>
